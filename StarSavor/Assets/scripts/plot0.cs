@@ -14,9 +14,9 @@ public class plot0 : MonoBehaviour
     public plot0Reader novelReader;//使程式碼可以引用excel抓取器程式碼的參數
     private int currentId;//紀錄現在使用到字典中的 整數 編號
 
-    private string[] CharacterNameList = { "PlayerCharacter", "npcCharacter" };
-    private string[] AvatarNameList = { "PlayerAvatar", "npcAvatar" };
-    private string[] ALLBackgroundList = { "場景1", "黑幕", "駕駛艙" };
+    private string[] CharacterNameList = { "PlayerCharacter", "npcCharacter1", "npcCharacter2" };
+    private string[] AvatarNameList = { "PlayerAvatar", "npcAvatar1", "npcAvatar2" };
+    private string[] ALLBackgroundList = { "實驗室", "黑幕", "駕駛艙" };
     private string[] ALLDialogueBoxList = { "DialogueBox", "對話框隱藏控制器" };
 
     void Start()
