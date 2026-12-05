@@ -1,17 +1,17 @@
 ﻿編號 ,名字,對話內容,接續編號,character,avatar,Background,DialogueBox
-1,阿翊,（阿翊一臉失落而憔悴的返回基地）,2,PlayerCharacter,PlayerAvatar,場景1,DialogueBox
-2,顧絲長官,做得很好，你又一次完美的完成任務了,3,npcCharacter,npcAvatar,場景1,DialogueBox
-3,阿翊,長官，我想問…剛剛在偵查艦裡的那些人是…誰,4,PlayerCharacter,PlayerAvatar,場景1,DialogueBox
-4,顧絲長官,敵人,5,npcCharacter,npcAvatar,場景1,DialogueBox
-5,阿翊,（提高聲量）我知道！我只是想問他們是誰！,6,PlayerCharacter,PlayerAvatar,場景1,DialogueBox
-6,阿翊,為什麼會一大群人坐著未裝載武器的艦？,7,PlayerCharacter,PlayerAvatar,場景1,DialogueBox
-7,阿翊,我們又為什麼要射殺他們！這跟我以往遇到的艦隊完全不同…,8,PlayerCharacter,PlayerAvatar,場景1,DialogueBox
-8,顧絲長官,就是阿法星人,9,npcCharacter,npcAvatar,場景1,DialogueBox
-9,阿翊,（提高聲量）告訴我長官,10,PlayerCharacter,PlayerAvatar,場景1,DialogueBox
-10,阿翊,他們是不是有一半都是手無寸鐵的小孩、甚至是平民？,11,PlayerCharacter,PlayerAvatar,場景1,DialogueBox
-11,顧絲長官,８Ｐ８１９，注意你的態度！！！,12,npcCharacter,npcAvatar,場景1,DialogueBox
-12,阿翊,長官…你剛剛說什麼？,13,PlayerCharacter,PlayerAvatar,場景1,DialogueBox
-13,顧絲長官,咳咳…沒什麼,14,npcCharacter,npcAvatar,場景1,DialogueBox
-14,顧絲長官,一位優秀的軍人不該知道太多繁雜的細節,15,npcCharacter,npcAvatar,場景1,DialogueBox
-15,顧絲長官,你也累了，你該去休息了,16,npcCharacter,npcAvatar,場景1,DialogueBox
-16,阿翊,（欲言又止）…是的,,PlayerCharacter,PlayerAvatar,場景1,DialogueBox
+1,,（成功抵達飛船邊）,2,,,飛船邊,DialogueBox
+2,阿翊,長官……妳不跟我一起走嗎,3,PlayerCharacter,PlayerAvatar,飛船邊,DialogueBox
+3,顧絲長官,（極力用刀抵擋守衛）我還有自己的事情要處理。,4,npcCharacter,npcAvatar,飛船邊,DialogueBox
+4,顧絲長官,你快走就對了！！！,5,npcCharacter,npcAvatar,飛船邊,DialogueBox
+5,阿翊,（心裡有陣暖暖的感覺）長官．．．謝謝妳一直以來的教誨．,6,PlayerCharacter,PlayerAvatar,飛船邊,DialogueBox
+6,顧絲長官,（極力用刀抵擋）別謝．．．快走．．．（成功打倒守衛）就對了！,7,npcCharacter,npcAvatar,飛船邊,DialogueBox
+7,阿翊,遵命！長官！,8,PlayerCharacter,PlayerAvatar,飛船邊,DialogueBox
+8,顧絲長官,走吧。這一次，沒有人會再替你下命令了。,9,npcCharacter,npcAvatar,飛船邊,DialogueBox
+9,阿翊,（關上艙門）永別了，我的故鄉,10,PlayerCharacter,PlayerAvatar,飛船邊,DialogueBox
+10,,,11,,,黑幕,對話框隱藏控制器
+11,阿翊,怎麼感覺似曾相似阿．．．,12,PlayerCharacter,PlayerAvatar,一個很陌生的田園星球,DialogueBox
+12,阿翊,不過在這裡，我再也不用聽命於誰了．．．真正能為自己活一次了．．．\n對吧，克萊茵小姐，您肯定聽得到吧！,13,PlayerCharacter,PlayerAvatar,一個很陌生的田園星球,DialogueBox
+13,阿翊,而過往的罪孽，它已經成為一道一道傷疤印在我身上,14,PlayerCharacter,PlayerAvatar,一個很陌生的田園星球,DialogueBox
+14,阿翊,我永遠逃不了,15,PlayerCharacter,PlayerAvatar,一個很陌生的田園星球,DialogueBox
+15,阿翊,往後的日子，就在這裡，開啟我自己的未來吧,16,PlayerCharacter,PlayerAvatar,一個很陌生的田園星球,DialogueBox
+16,,Ｔｈｅ　Ｅｎｄ．,,,,一個很陌生的田園星球,DialogueBox

@@ -18,7 +18,7 @@
 17,,然而在一次出勤的意外，你的經歷在夢裡竟然與自己的潛意識矛盾了起來，逐漸發現了某些不尋常的蛛絲馬跡——,18,,,黑幕,DialogueBox
 18,,,19,,,黑幕,對話框隱藏控制器
 19,,實驗室，光年８３３５年,20,,,實驗室,DialogueBox
-20,克萊茵,（隨著實驗艙的綠燈亮起，其中年輕的生命緩緩睜開眼睛）,21,npcCharacter2,npcAvatar2,實驗室,DialogueBox
+20,,（隨著實驗艙的綠燈亮起，其中年輕的生命緩緩睜開眼睛）,21,,,實驗室,DialogueBox
 21,克萊茵,哇！太好了！終於成功了！一定要拍張照紀念啊！,22,npcCharacter1,npcAvatar1,實驗室,DialogueBox
 22,克萊茵,（克萊茵開心到一直在實驗室轉圈圈，差點絆到旁邊的玻璃藥劑）,23,npcCharacter2,npcAvatar2,實驗室,DialogueBox
 23,克萊茵,天啊！他看我了耶天啊！天曉得我到底花了多少心血才生出你這個小帥氣…,24,npcCharacter1,npcAvatar1,實驗室,DialogueBox
