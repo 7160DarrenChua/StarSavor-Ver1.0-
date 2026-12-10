@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ffd0d6bc880d56a4ca98feb82cfa552f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 305385
+  packageName: Air Battle 3D - Game Template
+  packageVersion: 1.1
+  assetPath: Assets/AirBattle/Prefabs/Geometry/hill_012.prefab
+  uploadId: 733548

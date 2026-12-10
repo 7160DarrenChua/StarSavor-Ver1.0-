@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 34849e49eb6cb0944bff4d8c0670792d
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 305385
+  packageName: Air Battle 3D - Game Template
+  packageVersion: 1.1
+  assetPath: Assets/AirBattle/Prefabs/Targets/enemy-plane-1.prefab
+  uploadId: 733548

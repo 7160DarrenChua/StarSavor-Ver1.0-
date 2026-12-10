@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 089cfd839f38784468dce76d302cd245
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 305385
+  packageName: Air Battle 3D - Game Template
+  packageVersion: 1.1
+  assetPath: Assets/AirBattle/Art/Materials/mat-water-1.mat
+  uploadId: 733548

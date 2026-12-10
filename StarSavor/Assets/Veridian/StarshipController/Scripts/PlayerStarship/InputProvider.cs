@@ -69,7 +69,7 @@ namespace Veridian.Starship.Player
         }
 
         [Tooltip("Configure the desired keyboard and mouse controls for the game actions here.")]
-        public KeyBindings keyBindings = new KeyBindings();
+        public KeyBindings keyBindings;
 
         private InputActionAsset _inputAsset;
         private InputActionMap _playerMap;

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a11186d59123ae94fa657856cdabd26c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 305385
+  packageName: Air Battle 3D - Game Template
+  packageVersion: 1.1
+  assetPath: Assets/AirBattle/Prefabs/PlayerPlanes/PlayerPlane-1.prefab
+  uploadId: 733548

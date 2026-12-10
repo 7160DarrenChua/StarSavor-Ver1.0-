@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 4dd5256715822064db61e48e6cefc5cf
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 305385
+  packageName: Air Battle 3D - Game Template
+  packageVersion: 1.1
+  assetPath: Assets/AirBattle/Prefabs/Geometry/tree_001.prefab
+  uploadId: 733548

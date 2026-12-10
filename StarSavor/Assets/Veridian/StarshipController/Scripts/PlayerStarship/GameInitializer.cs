@@ -1,5 +1,4 @@
 using UnityEngine;
-using Veridian.Starship.Core;
 namespace Veridian.Starship.Player
 {
     /// <summary>
@@ -22,7 +21,6 @@ namespace Veridian.Starship.Player
         {
             // Initialize systems in order of dependency.
             if (!InitializeInputProvider()) return;
-            if (!InitializeGameStateManager()) return;
             if (!InitializeCameraSystem()) return;
             InitializePlayer();
         }
@@ -118,35 +116,6 @@ namespace Veridian.Starship.Player
             // 4. Link the driver with the camera system.
             // This call also triggers the cursor lock via the GameStateManager.
             _playerDriver.InitializePlayerView(starshipCam);
-        }
-
-        private bool InitializeGameStateManager()
-        {
-            if (GameStateManager.Instance != null)
-                return true;
-
-            GameStateManager existingManager =
-                FindFirstObjectByType<GameStateManager>();
-
-            if (existingManager != null)
-                return true;
-
-            GameObject managerObject =
-                new GameObject("GameStateManager");
-
-            managerObject.AddComponent<GameStateManager>();
-
-            if (GameStateManager.Instance == null)
-            {
-                Debug.LogError(
-                    "GameInitializer: Failed to initialize GameStateManager."
-                );
-                return false;
-            }
-
-            Debug.Log("GameStateManager successfully created.");
-
-            return true;
         }
     }
 }
