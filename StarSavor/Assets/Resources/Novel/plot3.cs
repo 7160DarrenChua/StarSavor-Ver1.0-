@@ -8,15 +8,15 @@ using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
 
-public class plot2 : MonoBehaviour
+public class plot3 : MonoBehaviour
 {
     public Text SpeakerName, SpeakeringContent;
-    public plot2Reader novelReader;//使程式碼可以引用excel抓取器程式碼的參數
+    public plot3Reader novelReader;//使程式碼可以引用excel抓取器程式碼的參數
     private int currentId;//紀錄現在使用到字典中的 整數 編號
 
-    private string[] CharacterNameList = { "PlayerCharacter", "npcCharacter1", "npcCharacter" };
-    private string[] AvatarNameList = { "PlayerAvatar", "npcAvatar1", "npcAvatar" };
-    private string[] ALLBackgroundList = { "實驗室", "黑幕", "駕駛艙", "基地", "秘密檔案室", "曾經的實驗室", "某個討論室", "飛船站" };
+    private string[] CharacterNameList = { "PlayerCharacter", "npcCharacter3" };
+    private string[] AvatarNameList = { "PlayerAvatar", "npcAvatar3" };
+    private string[] ALLBackgroundList = { "飛船邊", "黑幕", "一個很陌生的田園星球" };
     private string[] ALLDialogueBoxList = { "DialogueBox", "對話框隱藏控制器" };
 
     void Start()
@@ -40,7 +40,7 @@ public class plot2 : MonoBehaviour
             if (string.IsNullOrWhiteSpace(data[3]))
             {
                 Debug.Log("劇情結束，跳轉場景");
-                SceneManager.LoadScene("plot3");
+                SceneManager.LoadScene("plot4");
                 return;
             }
 

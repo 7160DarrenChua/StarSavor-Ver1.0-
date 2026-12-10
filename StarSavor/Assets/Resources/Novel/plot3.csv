@@ -1,12 +1,12 @@
 ﻿編號 ,名字,對話內容,接續編號,character,avatar,Background,DialogueBox
 1,,（成功抵達飛船邊）,2,,,飛船邊,DialogueBox
 2,阿翊,長官……妳不跟我一起走嗎,3,PlayerCharacter,PlayerAvatar,飛船邊,DialogueBox
-3,顧絲長官,（極力用刀抵擋守衛）我還有自己的事情要處理。,4,npcCharacter,npcAvatar,飛船邊,DialogueBox
-4,顧絲長官,你快走就對了！！！,5,npcCharacter,npcAvatar,飛船邊,DialogueBox
+3,顧絲長官,（極力用刀抵擋守衛）我還有自己的事情要處理。,4,npcCharacter3,npcAvatar3,飛船邊,DialogueBox
+4,顧絲長官,你快走就對了！！！,5,npcCharacter3,npcAvatar3,飛船邊,DialogueBox
 5,阿翊,（心裡有陣暖暖的感覺）長官．．．謝謝妳一直以來的教誨．,6,PlayerCharacter,PlayerAvatar,飛船邊,DialogueBox
-6,顧絲長官,（極力用刀抵擋）別謝．．．快走．．．（成功打倒守衛）就對了！,7,npcCharacter,npcAvatar,飛船邊,DialogueBox
+6,顧絲長官,（極力用刀抵擋）別謝．．．快走．．．（成功打倒守衛）就對了！,7,npcCharacter3,npcAvatar3,飛船邊,DialogueBox
 7,阿翊,遵命！長官！,8,PlayerCharacter,PlayerAvatar,飛船邊,DialogueBox
-8,顧絲長官,走吧。這一次，沒有人會再替你下命令了。,9,npcCharacter,npcAvatar,飛船邊,DialogueBox
+8,顧絲長官,走吧。這一次，沒有人會再替你下命令了。,9,npcCharacter3,npcAvatar3,飛船邊,DialogueBox
 9,阿翊,（關上艙門）永別了，我的故鄉,10,PlayerCharacter,PlayerAvatar,飛船邊,DialogueBox
 10,,,11,,,黑幕,對話框隱藏控制器
 11,阿翊,怎麼感覺似曾相似阿．．．,12,PlayerCharacter,PlayerAvatar,一個很陌生的田園星球,DialogueBox
