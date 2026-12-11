@@ -12,22 +12,22 @@ EditorBuildSettings:
     path: Assets/VeridianSystems/BurstLODDemo/Demo_BurstLOD_URP.unity
     guid: 657a3c634d8ef774ab80f62d004d9d64
   - enabled: 1
-    path: Assets/Scenes/cover.unity
+    path: Assets/scenes/cover.unity
     guid: eb0139f0eafabcb4288b65344d3acf37
   - enabled: 1
-    path: Assets/Scenes/plot0.unity
+    path: Assets/scenes/plot0.unity
     guid: b235a51c47358fa4fb89bb1ae7e8e151
   - enabled: 1
-    path: Assets/Scenes/plot1.unity
+    path: Assets/scenes/plot1.unity
     guid: ff85dcd543f3c074791f9a2a52789bda
   - enabled: 1
-    path: Assets/Scenes/plot2.unity
+    path: Assets/scenes/plot2.unity
     guid: 0cc6b5e49ca68414b96cd493f0c1ae71
   - enabled: 1
-    path: Assets/Scenes/plot3.unity
+    path: Assets/scenes/plot3.unity
     guid: 9a7d4a34cbf58ed4389b3292ffc58053
   - enabled: 1
-    path: "Assets/Scenes/\u6E2C\u8A66/plot4.unity"
+    path: "Assets/scenes/\u6E2C\u8A66/plot4.unity"
     guid: 5be980357a39729409704c7391aa2655
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
