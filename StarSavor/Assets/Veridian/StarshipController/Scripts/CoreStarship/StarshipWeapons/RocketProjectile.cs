@@ -220,7 +220,8 @@ namespace Veridian.Starship.Weapons
                 }
 
                 // This is now safe and will not crash
-                Instantiate(explosionVFXPrefab, impactPoint, impactRotation);
+//????????
+                Instantiate(explosionVFXPrefab, impactPoint, impactRotation);
             }
         }
 
