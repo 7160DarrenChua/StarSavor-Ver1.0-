@@ -130,7 +130,7 @@ GameObject:
   - component: {fileID: 581750393}
   - component: {fileID: 581750392}
   m_Layer: 0
-  m_Name: Game
+  m_Name: Story 11
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -145,36 +145,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 581750391}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4f27c3aa0fe785d46ad38a02068ce9d5, type: 3}
+  m_Script: {fileID: 11500000, guid: f347104c1e96e92418d366f786ff6b5c, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Main
-  text:
-    chapter: 
-    title: 
-    bacteria: []
-    intro: []
-    tutorial: []
-    judge:
-      title: 
-      body: 
-    success:
-      title: 
-      body: 
-    fail:
-      title: 
-      body: 
-    ui:
-      start: 
-      next: 
-      prev: 
-      skip: 
-      ok: 
-      confirm: 
-      retry: 
-      home: 
-      time: 
-      selected: 
-      rate: 
+  m_EditorClassIdentifier: Assembly-CSharp::Main1
+  waitForExternal: 1
+  onStoryFinished:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!4 &581750393
 Transform:
   m_ObjectHideFlags: 0

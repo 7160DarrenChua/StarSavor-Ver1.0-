@@ -29,7 +29,7 @@ public class cover : MonoBehaviour
     }
     public void Play_run()//按鈕按下去後跳轉場景的程式碼
     {
-        SceneManager.LoadScene("plot0");
+        SceneManager.LoadScene("1");
     }
 
     public void Quit_run()

@@ -507,8 +507,13 @@ public class Main : MonoBehaviour
     {
         Label(text.success.title, SUCCESS_TITLE, 100, C_ACCENT, true);
         Label(text.success.body, SUCCESS_BODY, 44, Color.white);
-        MakeButton("home", text.ui.home, SUCCESS_HOME, true, OnHome);
+        MakeButton("continueStory", "繼續劇情", SUCCESS_HOME, true, OnContinueStory);
         Play("success");
+    }
+
+    void OnContinueStory()
+    {
+        if (!busy) UnityEngine.SceneManagement.SceneManager.LoadScene("2");
     }
 
     void BuildFail()

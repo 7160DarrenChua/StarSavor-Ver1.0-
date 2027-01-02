@@ -29,5 +29,44 @@ EditorBuildSettings:
   - enabled: 1
     path: "Assets/scenes/\u6E2C\u8A66/plot4.unity"
     guid: 5be980357a39729409704c7391aa2655
+  - enabled: 1
+    path: Assets/scenes/NovelScenes/1.unity
+    guid: 660a7b955eac406c9f23ca456177d58f
+  - enabled: 1
+    path: Assets/scenes/NovelScenes/2.unity
+    guid: 5dd09d5938304d65a0c8bb0a42834bc6
+  - enabled: 1
+    path: Assets/scenes/NovelScenes/3.unity
+    guid: 9e9426a0bf0444b493c68755ca06ab6b
+  - enabled: 1
+    path: Assets/scenes/NovelScenes/4.unity
+    guid: f44680f15ca24db5bacd8ece236e085f
+  - enabled: 1
+    path: Assets/scenes/NovelScenes/5.unity
+    guid: 57a7369087664ba18b9fdf8e2cd9608d
+  - enabled: 1
+    path: Assets/scenes/NovelScenes/6.unity
+    guid: b75391bccb68415bad20c2a29d9042cf
+  - enabled: 1
+    path: Assets/scenes/NovelScenes/7.unity
+    guid: 40732c9d3b8b4356b899c26b79f9afc3
+  - enabled: 1
+    path: Assets/scenes/NovelScenes/8.unity
+    guid: fd643c3a01694859be483a863a82deb5
+  - enabled: 1
+    path: Assets/scenes/NovelScenes/9.unity
+    guid: 605f380f154c469aa130375b5977596f
+  - enabled: 1
+    path: Assets/scenes/NovelScenes/10.unity
+    guid: 00eb9ef5af3c46709944fbfbc072445d
+  - enabled: 1
+    path: Assets/scenes/NovelScenes/11.unity
+    guid: 4a27901b5bb746a5b258e993547e163d
+  - enabled: 1
+    path: Assets/scenes/NovelScenes/12.unity
+    guid: 85598f8fbfe3438caab9634e28c8eaad
+  - enabled: 1
+    path: Assets/scenes/Main.unity
+    guid: e26e218a2f54f9b4fa684679986b4e36
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
